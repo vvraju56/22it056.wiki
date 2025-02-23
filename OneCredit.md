@@ -8,6 +8,8 @@
 [22it056.txt](https://github.com/user-attachments/files/18928762/22it056.txt)
 ## 3.Add userid and email id
 ![image](https://github.com/user-attachments/assets/b44fa7fc-62b2-46f1-83bb-9cabc07f6ccc)
+## 4.Added txt
+![image](https://github.com/user-attachments/assets/c97cb02d-af31-4c8f-a15a-b04ab3777ab3)
 
 # 2.DockerHub
  `docker --version`
