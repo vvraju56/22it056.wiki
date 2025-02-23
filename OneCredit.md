@@ -20,10 +20,10 @@
 ## 6.Cmd to puch the 22it056.txt
 ### `git branch`
 ### `git branch -M main`
-### git remote add origin https://github.com/9750239227/22it056.git
-### git push origin -u main
-### git pull origin main --allow-unrelated-histories
-### git push origin -u main
+### `git remote add origin https://github.com/9750239227/22it056.git`
+### `git push origin -u main`
+### `git pull origin main --allow-unrelated-histories`
+### `git push origin -u main`
 ![image](https://github.com/user-attachments/assets/14c94c91-ce35-4bcc-8db8-354d670a3476)
 ![image](https://github.com/user-attachments/assets/5ec503d4-7fea-4323-ac84-418d09861e96)
 
