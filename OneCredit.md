@@ -13,6 +13,10 @@
 ## 4.Added txt
 ### `git commit -m "Added 22it056.txt"`
 ![image](https://github.com/user-attachments/assets/c97cb02d-af31-4c8f-a15a-b04ab3777ab3)
+### `git log`
+![image](https://github.com/user-attachments/assets/eade91a6-ccb0-4269-91b8-d6ec278f6b23)
+
+
 # 5.DockerHub
  `docker --version`
  ![image](https://github.com/user-attachments/assets/ded2db30-0704-4c63-9f4a-c363784a60fa)
