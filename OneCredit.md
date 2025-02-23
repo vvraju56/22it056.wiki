@@ -11,10 +11,10 @@
 ## 4.Added txt
 ![image](https://github.com/user-attachments/assets/c97cb02d-af31-4c8f-a15a-b04ab3777ab3)
 
-# 2.DockerHub
+# 4.DockerHub
  `docker --version`
  ![image](https://github.com/user-attachments/assets/ded2db30-0704-4c63-9f4a-c363784a60fa)
-# 3
+# 5
  
 
 # 3.Create github account
