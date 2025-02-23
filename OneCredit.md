@@ -7,8 +7,8 @@
 [22it056.txt](https://github.com/user-attachments/files/18928762/22it056.txt)
 ## 3.Add userid and email id
 ### `git add .\22it056.txt`
-### `git config --global user.name "github user ID"`
-### `git config --global user.email "emai ID"`
+### `git config --global user.name "9750239227"`
+### `git config --global user.email "vishnuraju922732@gmail.com"`
 ![image](https://github.com/user-attachments/assets/b44fa7fc-62b2-46f1-83bb-9cabc07f6ccc)
 ## 4.Added txt
 ### `git commit -m "Added 22it056.txt"`
