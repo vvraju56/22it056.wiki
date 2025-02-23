@@ -8,5 +8,5 @@
 
  
 
-# 3.Create hithub accound
- 
+# 3.Create github account
+# 4. Create DockerHub account
