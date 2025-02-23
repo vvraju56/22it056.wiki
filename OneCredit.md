@@ -11,6 +11,7 @@
 ### `git config --global user.email "emai ID"`
 ![image](https://github.com/user-attachments/assets/b44fa7fc-62b2-46f1-83bb-9cabc07f6ccc)
 ## 4.Added txt
+### `git commit -m "Added 22it056.txt"`
 ![image](https://github.com/user-attachments/assets/c97cb02d-af31-4c8f-a15a-b04ab3777ab3)
 # 5.DockerHub
  `docker --version`
