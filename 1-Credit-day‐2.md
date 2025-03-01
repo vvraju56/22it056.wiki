@@ -15,3 +15,9 @@
 ### `docker pull nginx `
 
 ![image](https://github.com/user-attachments/assets/6fbcc886-5f73-4520-b3eb-fdedfe571700)
+
+### `docker pull hello-world`
+![image](https://github.com/user-attachments/assets/6197ad9a-7f25-4bbc-b720-a54c3b82e0d8)
+
+### docker images
+![image](https://github.com/user-attachments/assets/322c2f24-b430-4341-9a21-742979485868)
