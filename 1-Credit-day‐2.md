@@ -73,5 +73,11 @@
 ### docker logout
 ![image](https://github.com/user-attachments/assets/8b816252-df9f-4f5b-9d3c-4f7b35449c34)
 
-Python 
+### Python run
 ![image](https://github.com/user-attachments/assets/cfec409e-85b2-488a-9650-c9eb275713a0)
+
+###localhost
+![image](https://github.com/user-attachments/assets/834d6c3c-91a5-4402-8f6e-88e1350f8c9f)
+
+![image](https://github.com/user-attachments/assets/b6f736ee-9bf3-4937-a96a-52e1eb6fbe93)
+
