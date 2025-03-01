@@ -27,3 +27,6 @@
 
 ### docker deleted
 ![image](https://github.com/user-attachments/assets/99b355ad-5b2d-4197-8850-a586a38cd12c)
+
+### `docker run hello-world`
+![image](https://github.com/user-attachments/assets/15f8075a-4cd3-4f53-9ffb-50a94fde3767)
