@@ -2,7 +2,7 @@
 ### `docker --version`
 ![image](https://github.com/user-attachments/assets/ded2db30-0704-4c63-9f4a-c363784a60fa)
 
-### docker version
+### `docker version`
 ![image](https://github.com/user-attachments/assets/2f703988-de3a-4323-bb57-aaca4c54ca99)
 
 ## 2.Sign in
