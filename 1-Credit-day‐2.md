@@ -47,3 +47,6 @@
 
 ### `docker pull docker/getting-started`
 ![image](https://github.com/user-attachments/assets/001852b2-8959-4bd8-84e9-8f9bf11b4132)
+
+### `docker image ls`
+![image](https://github.com/user-attachments/assets/f0c16850-95a4-4a4a-87aa-c343f40735e2)
