@@ -54,3 +54,6 @@
 ### `docker run docker/getting-started`
 
 ![image](https://github.com/user-attachments/assets/fd85cdbc-0162-48b0-8c96-0c2da221e965)
+
+### `docker container ps -a`
+![image](https://github.com/user-attachments/assets/1da745ca-bbb9-4178-8c9a-a97019ebe7ab)
