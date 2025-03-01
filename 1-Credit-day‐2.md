@@ -35,3 +35,9 @@
 ### `docker container ls`
 ### `docker container ps -a`
 ![image](https://github.com/user-attachments/assets/b6e6321f-df70-46bb-ab22-0a9f2a205969)
+
+![image](https://github.com/user-attachments/assets/d8212944-92f9-4a49-88a4-4e438c6fee27)
+
+![image](https://github.com/user-attachments/assets/67a1d4ce-c5d9-4b98-9677-3d82cf7b6056)
+
+![image](https://github.com/user-attachments/assets/35f11415-7c4d-4c64-b1d7-f7310b7e5d8b)
