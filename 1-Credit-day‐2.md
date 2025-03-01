@@ -24,3 +24,6 @@
 
 ### `docker rmi nginx`
 ![image](https://github.com/user-attachments/assets/8c2785f2-a601-4504-8a86-e5457d1ea09a)
+
+### docker deleted
+![image](https://github.com/user-attachments/assets/99b355ad-5b2d-4197-8850-a586a38cd12c)
