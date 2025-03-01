@@ -21,3 +21,6 @@
 
 ### docker images
 ![image](https://github.com/user-attachments/assets/322c2f24-b430-4341-9a21-742979485868)
+
+### `docker rmi nginx`
+![image](https://github.com/user-attachments/assets/8c2785f2-a601-4504-8a86-e5457d1ea09a)
