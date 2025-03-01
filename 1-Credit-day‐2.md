@@ -11,3 +11,7 @@
 ### `docker images`
 
 ![image](https://github.com/user-attachments/assets/fe297be4-e79a-4271-b9f8-7208002ec249)
+
+### `docker pull nginx `
+
+![image](https://github.com/user-attachments/assets/6fbcc886-5f73-4520-b3eb-fdedfe571700)
