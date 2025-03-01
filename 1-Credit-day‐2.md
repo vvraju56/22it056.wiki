@@ -50,3 +50,5 @@
 
 ### `docker image ls`
 ![image](https://github.com/user-attachments/assets/f0c16850-95a4-4a4a-87aa-c343f40735e2)
+
+### `docker run docker/getting-started`
