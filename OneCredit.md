@@ -29,8 +29,4 @@
 ![image](https://github.com/user-attachments/assets/14c94c91-ce35-4bcc-8db8-354d670a3476)
 ![image](https://github.com/user-attachments/assets/5ec503d4-7fea-4323-ac84-418d09861e96)
 
-# 4.DockerHub
-### `docker --version`
-![image](https://github.com/user-attachments/assets/ded2db30-0704-4c63-9f4a-c363784a60fa)
 
- 
