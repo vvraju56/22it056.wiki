@@ -57,3 +57,9 @@
 
 ### `docker container ps -a`
 ![image](https://github.com/user-attachments/assets/1da745ca-bbb9-4178-8c9a-a97019ebe7ab)
+
+### `docker run -d -p 56:80  docker/getting-started`
+![image](https://github.com/user-attachments/assets/91055b4e-1748-4567-93e9-a4691f0e1e53)
+
+### Port
+![image](https://github.com/user-attachments/assets/a51e6e39-b219-4ca2-aff9-af457815531c)
