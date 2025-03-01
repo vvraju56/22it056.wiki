@@ -44,3 +44,6 @@
 
 ### container delete
 ![image](https://github.com/user-attachments/assets/35f11415-7c4d-4c64-b1d7-f7310b7e5d8b)
+
+### `docker pull docker/getting-started`
+![image](https://github.com/user-attachments/assets/001852b2-8959-4bd8-84e9-8f9bf11b4132)
