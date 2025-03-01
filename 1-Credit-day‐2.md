@@ -30,3 +30,8 @@
 
 ### `docker run hello-world`
 ![image](https://github.com/user-attachments/assets/15f8075a-4cd3-4f53-9ffb-50a94fde3767)
+
+### `docker container ps`
+### `docker container ls`
+### `docker container ps -a`
+![image](https://github.com/user-attachments/assets/b6e6321f-df70-46bb-ab22-0a9f2a205969)
