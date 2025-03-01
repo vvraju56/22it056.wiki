@@ -1,4 +1,6 @@
-# Git
+# 1.Git
+# 2.Create github account
+# 3.Create DockerHub account
 ## 1.Git Installtion
 ### `git --version`
 ![image](https://github.com/user-attachments/assets/946fa2bc-7f7f-4bfe-aba0-abad46a97205)
@@ -27,10 +29,8 @@
 ![image](https://github.com/user-attachments/assets/14c94c91-ce35-4bcc-8db8-354d670a3476)
 ![image](https://github.com/user-attachments/assets/5ec503d4-7fea-4323-ac84-418d09861e96)
 
-# 5.DockerHub
+# 4.DockerHub
 ### `docker --version`
 ![image](https://github.com/user-attachments/assets/ded2db30-0704-4c63-9f4a-c363784a60fa)
 
  
-# 3.Create github account
-# 4. Create DockerHub account
