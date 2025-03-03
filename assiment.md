@@ -12,3 +12,10 @@
 
 # DockerHub Repository with Images:
 ![Screenshot 2025-03-03 203519](https://github.com/user-attachments/assets/a88cd933-5438-4a1a-ba4e-cf283f741266)
+
+# Docker Compose Up Command & Running Containers:
+
+## `docker-compose up -d`
+
+## `docker ps`
+
