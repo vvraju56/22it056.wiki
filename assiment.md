@@ -16,6 +16,9 @@
 # Docker Compose Up Command & Running Containers:
 
 ## `docker-compose up -d`
+![Screenshot 2025-03-03 204136](https://github.com/user-attachments/assets/04688565-8f0a-4450-9678-70e3c9276edb)
+![Screenshot 2025-03-03 204352](https://github.com/user-attachments/assets/e36878cd-fb4c-4ed1-9e5c-1c265da93c1c)
 
 ## `docker ps`
+![Screenshot 2025-03-03 204434](https://github.com/user-attachments/assets/8ce34857-245a-47e4-aa20-63ba3a22a1dc)
 
